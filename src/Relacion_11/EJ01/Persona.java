@@ -40,6 +40,16 @@ public class Persona {
         this.edad = edad;
     }
 
+    // Metodos
+    public void comer() {
+        System.out.println("La persona está comiendo.");
+    }
+
+    public void hablar() {
+        System.out.println("La persona está hablando.");
+    }
+
+
     @Override
     public String toString() {
         return "Persona [NIF=" + NIF + ", altura=" + altura + ", edad=" + edad + "]";
