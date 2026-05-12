@@ -2,9 +2,9 @@ package Relacion_11.EJ01;
 
 public class Persona {
     // Atributos
-    protected String NIF = "11111111A";
-    protected int altura = 175;
-    protected int edad = 25;
+    protected String NIF;
+    protected int altura;
+    protected int edad;
 
     // Constructores de persona
     public Persona() {
