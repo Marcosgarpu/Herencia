@@ -9,8 +9,8 @@ public class IngenieroInformatico extends Ingeniero {
         super();
     }
 
-    public IngenieroInformatico(String nIF, int altura, int edad) {
-        super(nIF, altura, edad);
+    public IngenieroInformatico(String nIF, int altura, int edad, String nombre, String apellidos, String fechaNacim) {
+        super(nIF, altura, edad, nombre, apellidos, fechaNacim);
     }
 
     // Metodos de un Ingeniero Infórmatico
