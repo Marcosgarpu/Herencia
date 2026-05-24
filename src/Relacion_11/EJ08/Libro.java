@@ -45,5 +45,4 @@ public class Libro extends Publicacion implements Prestable{
             + (prestado ? " (prestado)" : " (no prestado)");
     }
 
-
 }

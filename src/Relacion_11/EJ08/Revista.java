@@ -24,4 +24,5 @@ public class Revista extends Publicacion {
             + ", año de publicación: " + getAñoPublicacion();
     }
 
+    
 }

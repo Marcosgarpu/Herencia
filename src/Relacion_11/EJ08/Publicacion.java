@@ -1,6 +1,6 @@
 package Relacion_11.EJ08;
 
-public class Publicacion {
+public class Publicacion implements Comparable<Publicacion>{
     
     // Atributos
     private String ISBN;
@@ -27,6 +27,18 @@ public class Publicacion {
 
     public String getAñoPublicacion() {
         return añoPublicacion;
+    }
+
+    // CompareTo
+    @Override 
+    public int compareTo(Publicacion p) {
+        if (this.getTitulo().compareTo(p.getTitulo()) < 0) {
+            return -1;
+        } else if (this.getTitulo().compareTo(p.getTitulo()) > 1) {
+            return 1;
+        } else {
+            return 0;
+        }
     }
 
 }
