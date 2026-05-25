@@ -64,4 +64,21 @@ public class TestVehiculo {
         System.out.println("8. Salir");
         System.out.print("Elige una opción (1-8): ");
     }
+
+    public static void menuEjercicio10() {
+        System.out.println("VEHÍCULOS");
+        System.out.println("=========");
+        System.out.println("1. Anda con la bicicleta");
+        System.out.println("2. Haz el caballito con la bicicleta");
+        System.out.println("3. Arranca el coche");
+        System.out.println("4. Deten el coche");
+        System.out.println("5. Ver estado del coche");
+        System.out.println("6. Anda con el coche");
+        System.out.println("7. Quema rueda con el coche");
+        System.out.println("8. Ver kilometraje de la bicicleta");
+        System.out.println("9. Ver kilometraje del coche");
+        System.out.println("10. Ver kilometraje total");
+        System.out.println("11. Salir");
+        System.out.print("Elige una opción (1-11): ");
+    }
 }

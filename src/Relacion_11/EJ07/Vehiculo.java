@@ -1,6 +1,6 @@
 package Relacion_11.EJ07;
 
-abstract class Vehiculo {
+public abstract class Vehiculo {
     // Atributos
     protected static int vehiculosCreados = 0;
     protected static int kilometrosTotales = 0;
