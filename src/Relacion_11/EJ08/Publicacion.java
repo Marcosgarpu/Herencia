@@ -32,11 +32,11 @@ public class Publicacion implements Comparable<Publicacion>{
     // CompareTo
     @Override 
     public int compareTo(Publicacion p) {
-        if (this.getTitulo().compareTo(p.getTitulo()) < 0) {
+        if (this.getTitulo().compareTo(p.getTitulo()) < 0) { // this va antes
             return -1;
-        } else if (this.getTitulo().compareTo(p.getTitulo()) > 1) {
+        } else if (this.getTitulo().compareTo(p.getTitulo()) > 1) { // this va después
             return 1;
-        } else {
+        } else { // están en la misma posición
             return 0;
         }
     }
